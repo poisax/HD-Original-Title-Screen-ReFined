@@ -1,0 +1,62 @@
+title: Title Screen Customizaton Suite | ReFined | PS2 HD
+originalAuthor: Mikote111
+description: ReFined conversion of https://www.nexusmods.com/kingdomhearts2finalmix/mods/68.
+game: kh2
+dependencies: 
+assets:
+- name: remastered/menu/us/title.2ld/-3.png
+  method: copy
+  multi:
+  - name: remastered/menu/gr/title.2ld/-3.png
+  - name: remastered/menu/fr/title.2ld/-3.png
+  - name: remastered/menu/sp/title.2ld/-3.png
+  - name: remastered/menu/it/title.2ld/-3.png
+  - name: remastered/menu/us/title_fast.2ld/-3.png
+  - name: remastered/menu/gr/title_fast.2ld/-3.png
+  - name: remastered/menu/fr/title_fast.2ld/-3.png
+  - name: remastered/menu/sp/title_fast.2ld/-3.png
+  - name: remastered/menu/it/title_fast.2ld/-3.png
+  source:
+  - name: remastered/menu/titlescreen/regular_screen/-3.png
+- name: remastered/menu/us/title.2ld/-4.png
+  method: copy
+  multi:
+  - name: remastered/menu/gr/title.2ld/-4.png
+  - name: remastered/menu/fr/title.2ld/-4.png
+  - name: remastered/menu/sp/title.2ld/-4.png
+  - name: remastered/menu/it/title.2ld/-4.png
+  - name: remastered/menu/us/title_fast.2ld/-4.png
+  - name: remastered/menu/gr/title_fast.2ld/-4.png
+  - name: remastered/menu/fr/title_fast.2ld/-4.png
+  - name: remastered/menu/sp/title_fast.2ld/-4.png
+  - name: remastered/menu/it/title_fast.2ld/-4.png
+  source:
+  - name: remastered/menu/titlescreen/regular_screen/-4.png
+- name: remastered/menu/us/title.2ld/-5.png
+  method: copy
+  multi:
+  - name: remastered/menu/gr/title.2ld/-5.png
+  - name: remastered/menu/fr/title.2ld/-5.png
+  - name: remastered/menu/sp/title.2ld/-5.png
+  - name: remastered/menu/it/title.2ld/-5.png
+  - name: remastered/menu/us/title_fast.2ld/-5.png
+  - name: remastered/menu/gr/title_fast.2ld/-5.png
+  - name: remastered/menu/fr/title_fast.2ld/-5.png
+  - name: remastered/menu/sp/title_fast.2ld/-5.png
+  - name: remastered/menu/it/title_fast.2ld/-5.png
+  source:
+  - name: remastered/menu/titlescreen/regular_screen/-5.png
+- name: remastered/menu/us/title.2ld/-6.png
+  method: copy
+  multi:
+  - name: remastered/menu/gr/title.2ld/-6.png
+  - name: remastered/menu/fr/title.2ld/-6.png
+  - name: remastered/menu/sp/title.2ld/-6.png
+  - name: remastered/menu/it/title.2ld/-6.png
+  - name: remastered/menu/us/title_fast.2ld/-6.png
+  - name: remastered/menu/gr/title_fast.2ld/-6.png
+  - name: remastered/menu/fr/title_fast.2ld/-6.png
+  - name: remastered/menu/sp/title_fast.2ld/-6.png
+  - name: remastered/menu/it/title_fast.2ld/-6.png
+  source:
+  - name: remastered/menu/titlescreen/regular_screen/-6.png
